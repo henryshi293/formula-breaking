@@ -1,0 +1,12 @@
+# Race data is downloaded, never committed
+data/
+.env
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.pytest_cache/
+.ruff_cache/
+
+# Fan details must never be committed
+*.csv
